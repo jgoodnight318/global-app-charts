@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jgoodnight318.github.io/global-app-charts/sitemap.xml
